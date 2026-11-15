@@ -1,0 +1,9 @@
+[project]
+name = "airbnb-global-classroom-2026"
+version = "0.1.0"
+description = "Proyecto académico de analítica de Airbnb"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

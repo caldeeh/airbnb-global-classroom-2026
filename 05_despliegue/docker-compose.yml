@@ -1,0 +1,9 @@
+services:
+  airbnb-dashboard:
+    build:
+      context: ..
+      dockerfile: 05_despliegue/Dockerfile
+    container_name: airbnb-gc-2026
+    ports:
+      - "8050:8050"
+    restart: unless-stopped
