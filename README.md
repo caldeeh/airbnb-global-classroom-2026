@@ -2,7 +2,7 @@
 
 ## 1. Descripción del proyecto
 
-Desarrollar, entre el **7 de noviembre y el 3 de diciembre de 2026**, un producto analítico basado en datos públicos de Airbnb en **Ciudad de México, México**, orientado a apoyar a anfitriones independientes en la toma de decisiones sobre precios y posicionamiento competitivo de sus alojamientos.
+Desarrollar, entre el **7 de noviembre y el 3 de diciembre de 2026**, un producto analítico basado en datos públicos de Airbnb en **Chicago, Estados Unidos**, orientado a apoyar a anfitriones independientes en la toma de decisiones sobre precios y posicionamiento competitivo de sus alojamientos.
 
 El producto integrará análisis exploratorio de datos, modelos predictivos de regresión y clasificación, un tablero interactivo desarrollado en Dash y un prototipo desplegado en AWS mediante contenedores Docker.
 
@@ -20,15 +20,16 @@ La definición operacional de las categorías “recomendado” y “no recomend
 
 ### Alcance geográfico y datos seleccionados
 
-- **Ciudad:** Ciudad de México, México.
+- **Ciudad:** Chicago, Estados Unidos.
 - **Fuente:** [Inside Airbnb – Get the Data](https://insideairbnb.com/get-the-data/).
 - **Conjunto de datos:** `listings.csv.gz` (datos detallados de anuncios).
-- **Fecha de descarga:** 23 de septiembre de 2026.
-- **Archivo local:** `data/raw/listings_Mexico.csv.gz`.
-- **Registros identificados en la auditoría inicial:** 30.468 anuncios y 90 variables.
-- **Registros con precio disponible:** 28.358 (93,08%).
+- **Fecha de descarga:** 19 de septiembre de 2026.
+- **Archivo local:** `data/raw/listings_Chicago.csv.gz`.
+- **Registros identificados en la auditoría inicial:** 8.695 anuncios y 90 variables.
+- **Registros con precio válido después de la preparación:** 7.452.
+- **Registros excluidos del conjunto de análisis de precio por ausencia de precio válido:** 1.243.
 
-La ciudad se seleccionó después de comparar preliminarmente los conjuntos de datos de Bogotá y Ciudad de México. Ciudad de México ofrece un mayor volumen de anuncios, más diversidad de tipos de propiedad y mejor disponibilidad de calificaciones de huéspedes. Aunque Bogotá presentó una menor proporción de precios faltantes, la cantidad de registros con precio disponible en Ciudad de México se consideró suficiente para continuar. La comparación y su justificación están documentadas en el punto 7 del notebook `01_auditoria_inicial.ipynb`.
+La ciudad seleccionada para el desarrollo del proyecto es Chicago. La auditoría inicial y el proceso de selección y preparación de los datos se documentan en los notebooks de `01_ingenieria_datos/notebooks/`.
 
 ## 2. Fechas de entrega
 
@@ -70,7 +71,7 @@ Roles contemplados en la guía: Ingeniería de datos, Análisis de datos, Cienci
 
 ## 5. Datos de Inside Airbnb
 
-La guía solicita utilizar el archivo `listings.csv.gz` de Inside Airbnb. Para este proyecto se seleccionó Ciudad de México y se descargó el archivo correspondiente al 23 de septiembre de 2026.
+La guía solicita utilizar el archivo `listings.csv.gz` de Inside Airbnb. Para este proyecto se seleccionó Chicago y se descargó el archivo correspondiente al 19 de septiembre de 2026.
 
 Criterios de manejo de datos:
 
@@ -79,22 +80,30 @@ Criterios de manejo de datos:
 3. Documentar criterios de datos faltantes, formatos, variables, codificación y tratamiento de valores atípicos.
 4. No concluir que un dato es incorrecto ni eliminar observaciones sin justificar la decisión y conservar evidencia.
 5. Verificar la consistencia de las variables antes de utilizarlas en los modelos.
+6. Interpretar `estimated_occupancy_l365d` como una estimación y no como ocupación real observada.
 
 ## 6. Entorno de trabajo
 
-Se recomienda crear un entorno virtual por fuera del repositorio y utilizarlo desde Jupyter o VS Code. Para compatibilidad de librerías, la plantilla propone Python 3.11 o 3.12; el equipo debe acordar una única versión.
+Se recomienda crear un entorno virtual por fuera del repositorio y utilizarlo desde Jupyter o VS Code. La versión de Python y las dependencias deben ser compatibles con los archivos de `requirements.txt` y acordarse entre los integrantes cuando sea necesario reproducir el entorno.
+
+Ejemplo para crear y activar un entorno virtual en macOS/Linux:
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # macOS / Linux
-# .venv\\Scripts\\activate     # Windows
+source .venv/bin/activate
 
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python -m ipykernel install --user --name airbnb-gc-2026 --display-name "Python (Airbnb GC 2026)"
 ```
 
-La carpeta `.venv` no debe subirse a Git. En macOS/Linux, `source .venv/bin/activate` activa el entorno creado dentro del proyecto; si el equipo utiliza un entorno externo, debe ajustar el comando a su ruta.
+En Windows, la activación se realiza con:
+
+```bash
+.venv\Scripts\activate
+```
+
+La carpeta `.venv` no debe subirse a Git. Si un integrante utiliza un entorno externo, debe ajustar el procedimiento a su configuración local.
 
 ## 7. Aplicación y Docker (esqueleto inicial)
 
@@ -140,15 +149,24 @@ Ejemplos de mensajes:
 
 Los notebooks contienen secciones de trabajo y tareas por completar. Cada etapa debe incorporar el código ejecutado, resultados, interpretación y decisiones justificadas. Los resultados deben corresponder a las salidas reales obtenidas durante el desarrollo.
 
-## 10. Estado de definiciones del proyecto
+En ingeniería de datos, los notebooks principales son:
 
-- [x] Ciudad seleccionada: Ciudad de México.
+- `01_ingenieria_datos/notebooks/01_auditoria_inicial.ipynb`: auditoría inicial del conjunto de datos.
+- `01_ingenieria_datos/notebooks/02_limpieza_transformacion.ipynb`: limpieza, transformación, codificación y análisis de valores atípicos para Chicago.
+
+## 10. Estado de definiciones y avance del proyecto
+
+- [x] Ciudad seleccionada: Chicago, Estados Unidos.
 - [x] Usuario objetivo: anfitriones independientes de Airbnb.
 - [x] Preguntas de negocio definidas.
-- [x] Alcance geográfico incorporado al Project Charter.
-- [x] Comparación y justificación de la ciudad documentadas en el notebook de auditoría.
 - [x] Roles y responsabilidades operativas acordados y documentados.
-- [ ] Completar limpieza y transformación de datos.
+- [x] Auditoría inicial de los datos realizada.
+- [x] Limpieza y transformación de datos completadas.
+- [x] Tratamiento de datos faltantes y formatos documentado.
+- [x] Variables categóricas codificadas.
+- [x] Análisis de valores atípicos documentado; se conservaron los registros evaluados, sin eliminación automática.
+- [x] Informe de ingeniería de datos actualizado para Chicago.
+- [x] Notebook e informe de la Etapa 2 publicados en GitHub.
 - [ ] Completar análisis exploratorio y modelos predictivos.
 - [ ] Integrar el tablero y desplegar el prototipo.
 - [ ] Completar evaluación, evidencias y presentación final.
