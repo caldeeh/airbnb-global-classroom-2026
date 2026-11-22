@@ -23,13 +23,13 @@ La definición operacional de las categorías “recomendado” y “no recomend
 - **Ciudad:** Chicago, Estados Unidos.
 - **Fuente:** [Inside Airbnb – Get the Data](https://insideairbnb.com/get-the-data/).
 - **Conjunto de datos:** `listings.csv.gz` (datos detallados de anuncios).
-- **Fecha de descarga:** 19 de septiembre de 2026.
+- **Fecha de corte de los datos (Inside Airbnb):** 19 de septiembre de 2026 (`scrape_id` 20260919134040).
 - **Archivo local:** `data/raw/listings_Chicago.csv.gz`.
 - **Registros identificados en la auditoría inicial:** 8.695 anuncios y 90 variables.
 - **Registros con precio válido después de la preparación:** 7.452.
 - **Registros excluidos del conjunto de análisis de precio por ausencia de precio válido:** 1.243.
 
-La ciudad seleccionada para el desarrollo del proyecto es Chicago. La auditoría inicial y el proceso de selección y preparación de los datos se documentan en los notebooks de `01_ingenieria_datos/notebooks/`.
+La ciudad seleccionada para el desarrollo del proyecto es Chicago. La auditoría inicial y el proceso de selección y preparación de los datos se documentan en el notebook `01_ingenieria_datos/notebooks/02_limpieza_transformacion.ipynb`.
 
 ## 2. Fechas de entrega
 
@@ -39,7 +39,7 @@ La ciudad seleccionada para el desarrollo del proyecto es Chicago. La auditoría
 | Etapas 1, 3, 4, 5, 6, 7 y entregables asociados | 30 de noviembre de 2026 |
 | Presentación final (máximo 10 minutos) | 3 de diciembre de 2026 |
 
-Las fechas corresponden a la guía del proyecto; cualquier actualización debe confirmarse con los profesores. El plan interno del equipo se encuentra en `00_gestion_proyecto/cronograma_y_roles.xlsx`.
+Las fechas corresponden a la guía del proyecto; cualquier actualización debe confirmarse con los profesores. El plan de trabajo, cronograma y responsabilidades del equipo se encuentra en el Project Charter (`00_gestion_proyecto/documentos/project_charter.pdf`).
 
 ## 3. Roles y coordinación
 
@@ -50,7 +50,7 @@ Todos los integrantes participan en **Análisis de negocio**. La distribución o
 | Edwin | Ingeniería de datos; Ciencia de datos – clasificación; Despliegue y mantenimiento |
 | Camilo | Análisis de datos; Tablero de datos y API |
 
-Los tres integrantes del Tecnológico de Monterrey participan en los roles asignados por el equipo, incluyendo el desarrollo de regresión y las demás responsabilidades acordadas. La distribución completa se documenta en `00_gestion_proyecto/roles_responsabilidades.docx` y `00_gestion_proyecto/cronograma_y_roles.xlsx`.
+Los tres integrantes del Tecnológico de Monterrey participan en los roles asignados por el equipo, incluyendo el desarrollo de regresión y las demás responsabilidades acordadas. La distribución completa se documenta en el Project Charter (`00_gestion_proyecto/documentos/project_charter.pdf`).
 
 Roles contemplados en la guía: Ingeniería de datos, Análisis de datos, Ciencia de datos – regresión, Ciencia de datos – clasificación, Análisis de negocio, Tablero de datos y API, y Despliegue y mantenimiento.
 
@@ -71,7 +71,7 @@ Roles contemplados en la guía: Ingeniería de datos, Análisis de datos, Cienci
 
 ## 5. Datos de Inside Airbnb
 
-La guía solicita utilizar el archivo `listings.csv.gz` de Inside Airbnb. Para este proyecto se seleccionó Chicago y se descargó el archivo correspondiente al 19 de septiembre de 2026.
+La guía solicita utilizar el archivo `listings.csv.gz` de Inside Airbnb. Para este proyecto se seleccionó Chicago y se descargó la publicación de Inside Airbnb con fecha de corte del 19 de septiembre de 2026.
 
 Criterios de manejo de datos:
 
@@ -149,10 +149,9 @@ Ejemplos de mensajes:
 
 Los notebooks contienen secciones de trabajo y tareas por completar. Cada etapa debe incorporar el código ejecutado, resultados, interpretación y decisiones justificadas. Los resultados deben corresponder a las salidas reales obtenidas durante el desarrollo.
 
-En ingeniería de datos, los notebooks principales son:
+En ingeniería de datos, el notebook principal es:
 
-- `01_ingenieria_datos/notebooks/01_auditoria_inicial.ipynb`: auditoría inicial del conjunto de datos.
-- `01_ingenieria_datos/notebooks/02_limpieza_transformacion.ipynb`: limpieza, transformación, codificación y análisis de valores atípicos para Chicago.
+- `01_ingenieria_datos/notebooks/02_limpieza_transformacion.ipynb`: auditoría inicial del archivo original (sección 1.1), limpieza, transformación, codificación y análisis de valores atípicos para Chicago.
 
 ## 10. Estado de definiciones y avance del proyecto
 
