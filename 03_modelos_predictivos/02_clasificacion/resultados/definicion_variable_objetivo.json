@@ -1,0 +1,32 @@
+{
+  "variable_objetivo": "recomendado",
+  "regla": "number_of_reviews >= 5 AND review_scores_rating >= 4.8 AND estimated_occupancy_l365d >= mediana_evaluables",
+  "min_resenas": 5,
+  "umbral_calificacion": 4.8,
+  "umbral_ocupacion_noches": 138.0,
+  "registros_entrenamiento": 5586,
+  "porcentaje_recomendados": 34.4,
+  "registros_sin_evidencia": 1866,
+  "predictoras": [
+    "latitude",
+    "longitude",
+    "neighbourhood_cleansed",
+    "property_type",
+    "room_type",
+    "accommodates",
+    "bedrooms",
+    "beds",
+    "bathrooms_quantity",
+    "bathrooms_text",
+    "price_quote_price_per_night",
+    "availability_365"
+  ],
+  "excluidas_por_fuga": [
+    "id",
+    "review_scores_rating",
+    "estimated_occupancy_l365d",
+    "number_of_reviews",
+    "has_rating",
+    "host_is_superhost"
+  ]
+}
