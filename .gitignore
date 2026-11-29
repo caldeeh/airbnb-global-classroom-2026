@@ -1,25 +1,36 @@
+
+# macOS y archivos temporales
 .DS_Store
+*.log
+
+# Python
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
 .venv/
 venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y secretos
 .env
 .env.*
 !.env.example
+
+# Caché y herramientas de desarrollo
 .pytest_cache/
 .mypy_cache/
-*.log
 
-# Datos: conservar localmente; no subir archivos originales ni procesados pesados.
+# Datos: ignorar por defecto
 data/raw/*
-data/interim/*
 data/processed/*
-!data/raw/.gitkeep
-!data/interim/.gitkeep
-!data/processed/.gitkeep
 
-# Modelos serializados: versionar solo si el tamaño y las reglas del equipo lo permiten.
+# Excepciones: archivos versionados del proyecto
+!data/raw/listings_TEC.csv
+!data/processed/chicago_listings_clean_TEC.csv
+!data/processed/listings_clean.csv
+
+# Modelos serializados: revisar antes de versionar
 *.pkl
 *.joblib
 *.h5
@@ -30,4 +41,3 @@ data/processed/*
 # Resultados temporales
 mlruns/
 artifacts/
-.DS_Store

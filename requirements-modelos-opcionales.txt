@@ -1,3 +1,0 @@
-# Dependencias opcionales: acordar versiones con el equipo antes de instalar.
-# mlflow
-# tensorflow
