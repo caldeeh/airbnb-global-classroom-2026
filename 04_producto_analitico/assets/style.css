@@ -1,0 +1,30 @@
+body { margin: 0; background: #f4f6f8; font-family: "Segoe UI", Arial, sans-serif; color: #1f2933; }
+.contenedor { max-width: 1280px; margin: 0 auto; padding: 0 20px 30px; }
+header { padding: 22px 0 10px; }
+header h1 { margin: 0; font-size: 26px; color: #ff5a5f; }
+header p { margin: 4px 0 0; color: #616e7c; font-size: 13px; }
+.instruccion { background: #fff; border-left: 4px solid #2f6f9f; padding: 10px 14px; margin: 16px 0; font-size: 14px; }
+.nota { color: #616e7c; font-size: 13px; margin: 0 0 6px; }
+.panel { background: #fff; border-radius: 8px; padding: 14px 16px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.panel h3 { margin: 0 0 8px; font-size: 16px; }
+.filtro { max-width: 640px; margin-bottom: 12px; }
+.filtro label, .formulario label { font-size: 13px; font-weight: 600; display: block; margin: 10px 0 4px; }
+.fila-2 { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+.fila-asistente { display: grid; grid-template-columns: 380px 1fr; gap: 16px; align-items: start; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpi { background: #fff; border-radius: 8px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.kpi-titulo { font-size: 12px; color: #616e7c; text-transform: uppercase; letter-spacing: .4px; }
+.kpi-valor { font-size: 26px; font-weight: 700; margin-top: 4px; }
+.kpi-detalle { font-size: 12px; color: #616e7c; margin-top: 2px; }
+.kpi.ok { border-top: 4px solid #1b7f5b; } .kpi.ok .kpi-valor { color: #1b7f5b; }
+.kpi.no { border-top: 4px solid #c0504d; } .kpi.no .kpi-valor { color: #c0504d; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.formulario input[type=number] { width: 100%; box-sizing: border-box; padding: 6px; border: 1px solid #cbd2d9; border-radius: 4px; }
+.checklist-2 { display: grid; grid-template-columns: repeat(2, 1fr); font-size: 13px; }
+.boton { margin-top: 16px; width: 100%; padding: 11px; background: #ff5a5f; color: #fff; border: 0; border-radius: 6px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.boton:hover { background: #e04848; }
+.vacio { color: #616e7c; } .alerta { color: #c0504d; }
+footer { font-size: 12px; color: #616e7c; margin-top: 10px; }
+@media (max-width: 900px) { .fila-2, .fila-asistente { grid-template-columns: 1fr; } }
+.formulario .checklist-2 label, .formulario #in-compartido label { display: flex; align-items: center; gap: 6px; font-weight: 400; margin: 3px 0; }
