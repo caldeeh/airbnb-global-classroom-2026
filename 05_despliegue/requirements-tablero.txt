@@ -1,0 +1,9 @@
+# Dependencias del contenedor del tablero (versiones iguales a las usadas para serializar los modelos)
+dash>=3.0,<5.0
+plotly>=6.0
+pandas>=2.2
+numpy>=1.26
+scikit-learn==1.9.1
+joblib>=1.4
+tensorflow-cpu==2.21.0
+gunicorn>=23.0
