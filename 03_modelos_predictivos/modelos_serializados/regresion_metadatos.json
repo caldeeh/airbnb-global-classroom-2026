@@ -1,0 +1,67 @@
+{
+  "modelo": "Regresión lineal múltiple – Modelo 3 del equipo TEC (sin el 5 % de precios más altos)",
+  "archivo_modelo": "regresion_tec_m3.joblib",
+  "variables_numericas": [
+    "accommodates",
+    "bathrooms",
+    "bedrooms",
+    "beds",
+    "amenities_count",
+    "avg_minimum_nights",
+    "avg_maximum_nights",
+    "host_is_superhost",
+    "host_identity_verified",
+    "has_availability",
+    "latitude",
+    "longitude",
+    "amenity_wifi",
+    "amenity_kitchen",
+    "amenity_air_conditioning",
+    "amenity_pool",
+    "amenity_parking",
+    "amenity_washer",
+    "amenity_dryer",
+    "amenity_tv",
+    "amenity_gym",
+    "amenity_heating"
+  ],
+  "variables_categoricas": [
+    "neighbourhood_cleansed",
+    "room_type",
+    "property_type"
+  ],
+  "valores_por_defecto": {
+    "accommodates": 4.0,
+    "bathrooms": 1.0,
+    "bedrooms": 2.0,
+    "beds": 2.0,
+    "amenities_count": 43.0,
+    "avg_minimum_nights": 2.5,
+    "avg_maximum_nights": 365.0,
+    "host_is_superhost": 1.0,
+    "host_identity_verified": 1.0,
+    "has_availability": 1.0,
+    "latitude": 41.8954086,
+    "longitude": -87.658907,
+    "amenity_wifi": 1.0,
+    "amenity_kitchen": 1.0,
+    "amenity_air_conditioning": 1.0,
+    "amenity_pool": 0.0,
+    "amenity_parking": 1.0,
+    "amenity_washer": 1.0,
+    "amenity_dryer": 1.0,
+    "amenity_tv": 1.0,
+    "amenity_gym": 0.0,
+    "amenity_heating": 1.0
+  },
+  "precio_maximo_entrenamiento": 737.8399999999998,
+  "metricas_prueba": {
+    "mae_usd": 77.21,
+    "rmse_usd": 108.11,
+    "r2": 0.5255
+  },
+  "fuente": "03_modelos_predictivos/01_regresion/notebooks/TEC_02_modelos_regresion.ipynb",
+  "versiones": {
+    "scikit-learn": "1.9.1"
+  }
+}

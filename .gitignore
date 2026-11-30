@@ -37,7 +37,15 @@ data/processed/*
 *.keras
 *.pt
 *.pth
+# Excepción: modelos finales que usa el tablero (necesarios para Docker/AWS)
+!03_modelos_predictivos/modelos_serializados/*.joblib
+!03_modelos_predictivos/modelos_serializados/*.keras
 
 # Resultados temporales
 mlruns/
 artifacts/
+
+# MLflow: se versiona la base de experimentos de clasificación como soporte (mlflow.db)
+*.db
+!03_modelos_predictivos/02_clasificacion/mlflow.db
+mlartifacts/
