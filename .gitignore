@@ -49,3 +49,6 @@ artifacts/
 *.db
 !03_modelos_predictivos/02_clasificacion/mlflow.db
 mlartifacts/
+
+# Credenciales AWS
+*.pem
